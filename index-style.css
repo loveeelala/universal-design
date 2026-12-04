@@ -219,7 +219,7 @@ footer{
     }
 
     #projects nav li{
-        flex-basis: 100%
+        flex-basis: 100%;
     }
 }
 
