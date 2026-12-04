@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Design for Everyone | Not Just for Some</title>
+    <link rel="stylesheet" href="final-styles.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip">Skip to main content</a>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <a href="index.html" class="logo">Not Just for Some.</a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="why.html">WHY</a></li>
+                <li><a href="what.html">WHAT</a></li>
+                <li><a href="how.html" aria-current="page">HOW</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- HOW HERO -->
+        <section class="how-hero">
+            <p class="label">HOW / PUTTING IT INTO PRACTICE</p>
+            <h1>So, how do we design for everyone?</h1>
+            <p>
+                Inclusive design isn't just an idea. It's built through
+                everyday decisions about how websites look, feel, and work.
+            </p>
+        </section>
+
+        <!-- INTRO -->
+        <section class="how-intro">
+            <p class="label">BEYOND APPEARANCES</p>
+            <h2>A website can look great and still leave people out.</h2>
+            <p>
+                Good accessibility goes beyond visual design. It considers
+                how people navigate, understand, and interact with a website.
+                Here are some practical ways to make those experiences better.
+            </p>
+        </section>
+
+        <!-- TECHNIQUES -->
+        <section class="how-techniques">
+
+            <!-- STRUCTURE -->
+            <article class="technique">
+                <span class="tech-number">01</span>
+                <div>
+                    <p class="label">STRUCTURE</p>
+                    <h2>Give your content meaning.</h2>
+                    <p>
+                        Use HTML elements based on their purpose. Clear
+                        headings and page landmarks help people understand
+                        the structure of a website and find information
+                        more easily.
+                    </p>
+                    <p class="tech-tip">
+                        <strong>Think about it:</strong> Organize your page
+                        with clear headings and sections instead of putting
+                        all your content into one large block.
+                    </p>
+                </div>
+            </article>
+
+            <!-- VISUAL DESIGN -->
+            <article class="technique">
+                <span class="tech-number">02</span>
+                <div>
+                    <p class="label">VISUAL DESIGN</p>
+                    <h2>Make information easy to see.</h2>
+                    <p>
+                        Choose readable typography, sufficient color
+                        contrast, and a clear visual hierarchy. Text
+                        should stand out from its background, and color
+                        shouldn't be the only way information is communicated.
+                    </p>
+                    <p class="tech-tip">
+                        <strong>Think about it:</strong> Pair a red error
+                        message with a written explanation instead of
+                        relying on red alone to communicate a problem.
+                    </p>
+                </div>
+            </article>
+
+            <!-- NAVIGATION -->
+            <article class="technique">
+                <span class="tech-number">03</span>
+                <div>
+                    <p class="label">NAVIGATION</p>
+                    <h2>Make navigation work for everyone.</h2>
+                    <p>
+                        Not everyone uses a mouse to browse the web.
+                        Links, buttons, and menus should also be accessible
+                        through keyboard navigation. Visible focus indicators
+                        help users keep track of where they are on a page.
+                    </p>
+                    <p class="tech-tip">
+                        <strong>Think about it:</strong> Can you navigate
+                        through your entire website using only the Tab key?
+                    </p>
+                </div>
+            </article>
+
+            <!-- IMAGES AND MEDIA -->
+            <article class="technique">
+                <span class="tech-number">04</span>
+                <div>
+                    <p class="label">IMAGES AND MEDIA</p>
+                    <h2>Give images and media context.</h2>
+                    <p>
+                        Informative images should have alternative text
+                        describing what they show. Videos should include
+                        captions, and audio content should have a text
+                        alternative so more people can access the information.
+                    </p>
+                    <p class="tech-tip">
+                        <strong>Think about it:</strong> If someone couldn't
+                        see an image, would its alternative text still
+                        communicate the important information?
+                    </p>
+                </div>
+            </article>
+
+            <!-- RESPONSIVE DESIGN -->
+            <article class="technique">
+                <span class="tech-number">05</span>
+                <div>
+                    <p class="label">RESPONSIVE DESIGN</p>
+                    <h2>Design beyond one screen size.</h2>
+                    <p>
+                        Websites should adapt to phones, tablets, and
+                        larger screens. Flexible layouts, readable text,
+                        and enough space around interactive elements help
+                        people use a website across different devices.
+                    </p>
+                    <p class="tech-tip">
+                        <strong>Think about it:</strong> Does your website
+                        still work when viewed on a phone or when someone
+                        zooms in to make the text larger?
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- TESTING -->
+        <section class="how-testing">
+            <p class="label">THE FINAL STEP</p>
+            <h2>Don't just assume it works. Test it.</h2>
+            <p>
+                Accessibility needs to be checked, not guessed.
+                Automated tools can identify potential issues, but
+                testing a website with different input methods and
+                assistive technologies is just as important.
+            </p>
+
+            <div class="testing-grid">
+
+                <article>
+                    <h3>Run an accessibility scan.</h3>
+                    <p>
+                        Tools like WAVE, Lighthouse, and Silktide can
+                        help identify issues with contrast, missing
+                        alternative text, and page structure.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Try using only a keyboard.</h3>
+                    <p>
+                        Navigate through the website without a mouse.
+                        Make sure every link and button is reachable
+                        and that you can always see where you are.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Experience the website differently.</h3>
+                    <p>
+                        Check how the website works with a screen reader,
+                        larger text, and different screen sizes. Think
+                        beyond how it looks on your own device.
+                    </p>
+                </article>
+
+            </div>
+
+            <p class="source-note">
+                Want to learn more?
+                <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">Explore WCAG guidelines</a>
+                or try the
+                <a href="https://wave.webaim.org/">WAVE accessibility tool</a>.
+            </p>
+        </section>
+
+        <!-- CLOSING -->
+        <section class="how-closing">
+            <p class="label">DESIGN WITH INTENTION</p>
+            <h2>Accessibility isn't an extra feature. It's part of good design.</h2>
+            <a href="index.html">Back to home →</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Not Just for Some.</p>
+        <p>Design should include everyone.</p>
+    </footer>
+
+</body>
+</html>
